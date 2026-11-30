@@ -1,0 +1,36 @@
+/* ==========================================================================
+   ProductShowcase Component Styles (modules/home/components/ProductShowcase.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-showcase {
+  padding-top: var(--spacing-24);
+  padding-bottom: var(--spacing-24);
+  position: relative;
+  background: #FFFFFF;
+}
+
+.tnx-showcase__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-8);
+}
+
+.tnx-showcase__card-item {
+  display: flex;
+}
+
+.tnx-showcase__card-item > div {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .tnx-showcase__grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

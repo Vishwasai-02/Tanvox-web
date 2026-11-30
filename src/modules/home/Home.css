@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Home Page Layout Styles (modules/home/Home.css)
+   ========================================================================== */
+
+.tnx-home-page {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,27 @@
+/* ==========================================================================
+   ContactFormSection Component Styles (modules/contact/components/ContactFormSection.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-contact-form-sec {
+  display: flex;
+  flex-direction: column;
+}
+
+.tnx-contact-form-sec__header {
+  margin-bottom: var(--spacing-6);
+}
+
+.tnx-contact-form-sec__title {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  margin-bottom: var(--spacing-2);
+  color: #111827;
+}
+
+.tnx-contact-form-sec__desc {
+  font-size: var(--font-size-sm);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+  margin: 0;
+}

@@ -1,0 +1,96 @@
+/* ==========================================================================
+   SectionHeading Component Styles
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-section-heading {
+  margin-bottom: var(--spacing-12);
+  display: flex;
+  flex-direction: column;
+}
+
+.tnx-section-heading--center {
+  align-items: center;
+  text-align: center;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tnx-section-heading--left {
+  align-items: flex-start;
+  text-align: left;
+  max-width: 760px;
+}
+
+.tnx-section-heading--right {
+  align-items: flex-end;
+  text-align: right;
+  max-width: 760px;
+  margin-left: auto;
+}
+
+/* Badge */
+.tnx-section-heading__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: 5px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(79, 70, 229, 0.06);
+  border: 1px solid rgba(79, 70, 229, 0.2);
+  margin-bottom: var(--spacing-4);
+}
+
+.tnx-section-heading__badge-pulse {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-accent-red);
+  box-shadow: 0 0 6px rgba(239, 68, 68, 0.6);
+  animation: badgePulse 2s infinite ease-in-out;
+}
+
+.tnx-section-heading__badge-text {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent-indigo);
+}
+
+/* Title & Description */
+.tnx-section-heading__title {
+  margin-bottom: var(--spacing-4);
+  line-height: var(--line-height-tight);
+  color: #111827;
+}
+
+.tnx-section-heading__desc {
+  font-size: var(--font-size-lg);
+  color: var(--text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin: 0;
+}
+
+@keyframes badgePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 0.6;
+  }
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 768px) {
+  .tnx-section-heading {
+    margin-bottom: var(--spacing-8);
+  }
+
+  .tnx-section-heading__desc {
+    font-size: var(--font-size-base);
+  }
+}

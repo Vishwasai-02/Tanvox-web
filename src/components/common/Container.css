@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Container Component Styles
+   ========================================================================== */
+
+.tnx-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+  position: relative;
+}
+
+.tnx-container--narrow {
+  max-width: var(--container-narrow-width);
+}
+
+.tnx-container--fluid {
+  max-width: 100%;
+  padding-left: var(--spacing-8);
+  padding-right: var(--spacing-8);
+}
+
+/* Tablet Breakpoint */
+@media (max-width: 1024px) {
+  .tnx-container {
+    padding-left: var(--spacing-6);
+    padding-right: var(--spacing-6);
+  }
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 640px) {
+  .tnx-container {
+    padding-left: var(--spacing-4);
+    padding-right: var(--spacing-4);
+  }
+
+  .tnx-container--fluid {
+    padding-left: var(--spacing-4);
+    padding-right: var(--spacing-4);
+  }
+}

@@ -1,0 +1,35 @@
+/* ==========================================================================
+   IndustriesSection Component Styles (modules/home/components/IndustriesSection.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-ind-sec {
+  padding-top: var(--spacing-24);
+  padding-bottom: var(--spacing-24);
+  position: relative;
+  background: #FFFFFF;
+}
+
+.tnx-ind-sec__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-6);
+}
+
+.tnx-ind-sec__item {
+  display: flex;
+}
+
+.tnx-ind-sec__item > div {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .tnx-ind-sec__grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

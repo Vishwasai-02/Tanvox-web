@@ -1,0 +1,104 @@
+/* ==========================================================================
+   DevelopmentProcess Component Styles (modules/home/components/DevelopmentProcess.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-proc {
+  padding-top: var(--spacing-24);
+  padding-bottom: var(--spacing-24);
+  position: relative;
+  background: #FFFFFF;
+}
+
+.tnx-proc__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-6);
+}
+
+.tnx-proc__step-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-card);
+}
+
+.tnx-proc__step-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(79, 70, 229, 0.35);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.tnx-proc__card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-6);
+}
+
+.tnx-proc__number {
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  font-family: var(--font-family-mono);
+  color: #CBD5E1;
+}
+
+.tnx-proc__icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #EF4444;
+  transition: all var(--transition-fast);
+}
+
+.tnx-proc__step-card:hover .tnx-proc__icon-box {
+  background: linear-gradient(110deg, #EF4444 0%, #4F46E5 100%);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+}
+
+.tnx-proc__title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  margin-bottom: var(--spacing-1);
+  color: #111827;
+}
+
+.tnx-proc__tagline {
+  font-size: var(--font-size-xs);
+  color: #4F46E5;
+  font-weight: 700;
+  margin-bottom: var(--spacing-4);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tnx-proc__desc {
+  font-size: var(--font-size-sm);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .tnx-proc__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .tnx-proc__grid {
+    grid-template-columns: 1fr;
+  }
+}

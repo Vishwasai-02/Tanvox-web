@@ -1,0 +1,128 @@
+/* ==========================================================================
+   PrimaryButton Component Styles
+   Theme: Consistent Red-to-Indigo Blue Gradient
+   ========================================================================== */
+
+.tnx-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-2);
+  font-family: var(--font-family-sans);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+  white-space: nowrap;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+/* Button Sizes */
+.tnx-btn--sm {
+  padding: 0.5rem 1.15rem;
+  font-size: var(--font-size-xs);
+  border-radius: var(--radius-sm);
+  height: 38px;
+}
+
+.tnx-btn--md {
+  padding: 0.75rem 1.65rem;
+  font-size: var(--font-size-sm);
+  height: 44px;
+}
+
+.tnx-btn--lg {
+  padding: 0.9rem 2.25rem;
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-md);
+  height: 52px;
+}
+
+/* Primary Button (Strict Red-to-Indigo Blue Gradient) */
+.tnx-btn--primary,
+.tnx-btn--glow {
+  background: linear-gradient(110deg, #EF4444 0%, #4F46E5 100%);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-btn-primary);
+  border: 1px solid transparent;
+}
+
+.tnx-btn--primary:hover,
+.tnx-btn--glow:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-btn-hover);
+  color: #FFFFFF;
+}
+
+/* Secondary Button (White Background, Indigo Border & Text, Light Tint Hover) */
+.tnx-btn--secondary {
+  background: #FFFFFF;
+  color: #4F46E5;
+  border: 1.5px solid #4F46E5;
+  box-shadow: var(--shadow-sm);
+}
+
+.tnx-btn--secondary:hover {
+  background: rgba(79, 70, 229, 0.04);
+  color: #3730A3;
+  border-color: #3730A3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.15);
+}
+
+/* Outline Button (White Background, Red Border & Text) */
+.tnx-btn--outline {
+  background: #FFFFFF;
+  color: #EF4444;
+  border: 1.5px solid #EF4444;
+  box-shadow: var(--shadow-sm);
+}
+
+.tnx-btn--outline:hover {
+  background: rgba(239, 68, 68, 0.04);
+  color: #DC2626;
+  border-color: #DC2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.15);
+}
+
+/* Ghost Button */
+.tnx-btn--ghost {
+  background: transparent;
+  color: #64748B;
+}
+
+.tnx-btn--ghost:hover {
+  background: #F1F5F9;
+  color: #111827;
+}
+
+/* Disabled State */
+.tnx-btn--disabled,
+.tnx-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+/* Icon alignment */
+.tnx-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  transition: transform var(--transition-fast);
+}
+
+.tnx-btn:hover .tnx-btn__icon--right {
+  transform: translateX(3px);
+}
+
+.tnx-btn:hover .tnx-btn__icon--left {
+  transform: translateX(-3px);
+}

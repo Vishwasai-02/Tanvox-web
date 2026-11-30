@@ -1,0 +1,131 @@
+/* ==========================================================================
+   ServiceCard Component Styles
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-service-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.tnx-service-card:hover {
+  border-color: rgba(79, 70, 229, 0.35);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.tnx-service-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-5);
+}
+
+.tnx-service-card__icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4F46E5;
+  transition: all var(--transition-fast);
+}
+
+.tnx-service-card:hover .tnx-service-card__icon-wrap {
+  background: linear-gradient(110deg, #EF4444 0%, #4F46E5 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+  border-color: transparent;
+}
+
+.tnx-service-card__category {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+}
+
+.tnx-service-card__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-3);
+  color: #111827;
+}
+
+.tnx-service-card__summary {
+  font-size: var(--font-size-sm);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--spacing-5);
+  flex-grow: 1;
+}
+
+.tnx-service-card__deliverables {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  margin-bottom: var(--spacing-5);
+}
+
+.tnx-service-card__deliverable-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-2);
+  font-size: var(--font-size-xs);
+  color: #475569;
+}
+
+.tnx-service-card__check {
+  color: #10B981;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.tnx-service-card__tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+  margin-bottom: var(--spacing-5);
+}
+
+.tnx-service-card__tag {
+  font-size: var(--font-size-xs);
+  font-family: var(--font-family-mono);
+  background: #F8FAFC;
+  color: #64748B;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+}
+
+.tnx-service-card__action {
+  margin-top: auto;
+  padding-top: var(--spacing-4);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.tnx-service-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: #4F46E5;
+  transition: color var(--transition-fast);
+}
+
+.tnx-service-card__cta:hover {
+  color: #EF4444;
+}

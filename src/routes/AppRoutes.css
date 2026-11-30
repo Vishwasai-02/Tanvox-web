@@ -1,0 +1,10 @@
+/* ==========================================================================
+   AppRoutes Component Styles (routes/AppRoutes.css)
+   ========================================================================== */
+
+.tnx-routes-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

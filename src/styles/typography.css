@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Global Typography Defaults
+   Clean, Bright Theme with Dark Navy Headings and Secondary Gray Text
+   ========================================================================== */
+
+body {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-base);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-sans);
+  color: #111827; /* Dark navy */
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 4vw + 1rem, var(--font-size-hero));
+  font-weight: 800;
+}
+
+h2 {
+  font-size: clamp(1.85rem, 3vw + 0.5rem, var(--font-size-5xl));
+}
+
+h3 {
+  font-size: clamp(1.35rem, 2vw + 0.5rem, var(--font-size-3xl));
+  font-weight: 600;
+}
+
+h4 {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+}
+
+h5 {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+h6 {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+}
+
+p {
+  color: #64748B; /* Secondary gray */
+  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-base);
+}
+
+code,
+pre,
+kbd {
+  font-family: var(--font-family-mono);
+  font-size: 0.9em;
+}
+
+/* Red-to-Indigo Gradient Text Accent */
+.text-gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-cyan {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

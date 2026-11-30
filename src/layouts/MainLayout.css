@@ -1,0 +1,19 @@
+/* ==========================================================================
+   MainLayout Component Styles (layouts/MainLayout.css)
+   ========================================================================== */
+
+.tnx-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+}
+
+.tnx-layout__main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}

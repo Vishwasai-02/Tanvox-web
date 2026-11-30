@@ -1,0 +1,110 @@
+/* ==========================================================================
+   IndustryCard Component Styles
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-industry-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-card);
+}
+
+.tnx-industry-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 70, 229, 0.35);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.tnx-industry-card__icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-md);
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #EF4444;
+  margin-bottom: var(--spacing-5);
+  transition: all var(--transition-fast);
+}
+
+.tnx-industry-card:hover .tnx-industry-card__icon-box {
+  transform: scale(1.05);
+  background: linear-gradient(110deg, #EF4444 0%, #4F46E5 100%);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+}
+
+.tnx-industry-card__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-1);
+  color: #111827;
+}
+
+.tnx-industry-card__subtitle {
+  font-size: var(--font-size-xs);
+  color: #4F46E5;
+  font-weight: 600;
+  margin-bottom: var(--spacing-4);
+}
+
+.tnx-industry-card__desc {
+  font-size: var(--font-size-sm);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--spacing-5);
+  flex-grow: 1;
+}
+
+.tnx-industry-card__stats {
+  margin-bottom: var(--spacing-5);
+}
+
+.tnx-industry-card__stats-badge {
+  display: inline-block;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #059669;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.tnx-industry-card__apps {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: var(--spacing-4);
+}
+
+.tnx-industry-card__apps-label {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  margin-bottom: var(--spacing-2);
+}
+
+.tnx-industry-card__pill-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.tnx-industry-card__pill {
+  font-size: var(--font-size-xs);
+  background: #F8FAFC;
+  color: #475569;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+}

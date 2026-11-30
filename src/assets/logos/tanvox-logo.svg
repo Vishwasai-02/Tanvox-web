@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <defs>
+    <linearGradient id="tanvoxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 8 L22 8 L28 20 L22 32 L10 32 L16 20 Z" fill="url(#tanvoxGrad)"/>
+  <circle cx="28" cy="20" r="3" fill="#EF4444"/>
+  <text x="40" y="27" fill="#111827" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="20" letter-spacing="2">TANVOX</text>
+</svg>

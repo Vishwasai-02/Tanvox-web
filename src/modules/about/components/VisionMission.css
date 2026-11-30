@@ -1,0 +1,90 @@
+/* ==========================================================================
+   VisionMission Component Styles (modules/about/components/VisionMission.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-vision-mission {
+  padding-top: var(--spacing-12);
+  padding-bottom: var(--spacing-20);
+  background: #FFFFFF;
+}
+
+.tnx-vision-mission__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-8);
+}
+
+.tnx-vision-mission__card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-10);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.tnx-vision-mission__card--mission {
+  border-top: 3px solid #EF4444;
+}
+
+.tnx-vision-mission__card--vision {
+  border-top: 3px solid #4F46E5;
+}
+
+.tnx-vision-mission__icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4F46E5;
+  margin-bottom: var(--spacing-4);
+}
+
+.tnx-vision-mission__card--mission .tnx-vision-mission__icon-box {
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.2);
+  color: #EF4444;
+}
+
+.tnx-vision-mission__label {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: var(--spacing-2);
+}
+
+.tnx-vision-mission__title {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  margin-bottom: var(--spacing-4);
+  color: #111827;
+}
+
+.tnx-vision-mission__text {
+  font-size: var(--font-size-base);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .tnx-vision-mission__grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+
+  .tnx-vision-mission__card {
+    padding: var(--spacing-6);
+  }
+}

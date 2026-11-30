@@ -1,0 +1,104 @@
+/* ==========================================================================
+   ContactDetails Component Styles (modules/contact/components/ContactDetails.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.tnx-contact-details__title {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  margin-bottom: var(--spacing-2);
+  color: #111827;
+}
+
+.tnx-contact-details__desc {
+  font-size: var(--font-size-base);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+  margin: 0;
+}
+
+.tnx-contact-details__info-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-5);
+}
+
+.tnx-contact-details__info-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+}
+
+.tnx-contact-details__icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4F46E5;
+  flex-shrink: 0;
+}
+
+.tnx-contact-details__lbl {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.tnx-contact-details__val {
+  font-size: var(--font-size-sm);
+  color: #111827;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+a.tnx-contact-details__val:hover {
+  color: #4F46E5;
+  text-decoration: underline;
+}
+
+/* Security */
+.tnx-contact-details__security {
+  background: #F8FAFC;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-5);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.tnx-contact-details__lock {
+  color: #059669;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.tnx-contact-details__sec-title {
+  display: block;
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.tnx-contact-details__sec-desc {
+  font-size: 11px;
+  color: #64748B;
+  line-height: var(--line-height-normal);
+  margin: 0;
+}

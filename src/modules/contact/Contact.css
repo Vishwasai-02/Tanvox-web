@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Contact Page Styles (modules/contact/Contact.css)
+   Clean, Bright Theme
+   ========================================================================== */
+
+.tnx-contact-page {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+}
+
+.tnx-contact-hero {
+  padding-top: calc(80px + var(--spacing-16));
+  padding-bottom: var(--spacing-16);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.tnx-contact-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.04) 0%, rgba(79, 70, 229, 0.04) 50%, transparent 70%);
+  z-index: var(--z-negative);
+  pointer-events: none;
+}
+
+.tnx-contact-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(79, 70, 229, 0.06);
+  border: 1px solid rgba(79, 70, 229, 0.2);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4F46E5;
+  margin-bottom: var(--spacing-6);
+}
+
+.tnx-contact-hero__title {
+  margin-bottom: var(--spacing-6);
+  line-height: var(--line-height-tight);
+  color: #111827;
+}
+
+.tnx-contact-hero__desc {
+  font-size: var(--font-size-lg);
+  color: #64748B;
+  line-height: var(--line-height-relaxed);
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Main Grid */
+.tnx-contact-main {
+  padding-bottom: var(--spacing-24);
+  background: #FFFFFF;
+}
+
+.tnx-contact-page__grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: var(--spacing-12);
+  align-items: flex-start;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .tnx-contact-page__grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-10);
+  }
+}
